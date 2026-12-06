@@ -57,6 +57,7 @@ After the `recipe` run:
 .venv/Scripts/python.exe src/robustness.py --run-dir results/manifest_train5/mobilevitv2_geometric_wce --manifest data/manifest_train5.csv   # Table IX
 .venv/Scripts/python.exe src/explain.py    --run-dir results/manifest_train5/mobilevitv2_geometric_wce --manifest data/manifest_train5.csv   # Figs 1-2
 .venv/Scripts/python.exe src/report.py     # results/tables/*.csv|md, laid out like the paper's tables
+.venv/Scripts/python.exe src/significance.py   # paired bootstrap 95% CIs for the main comparisons
 ```
 
 A single configuration can also be run directly, e.g.
